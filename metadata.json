@@ -1,0 +1,6 @@
+{
+  "name": "Hippocrates — AI Clinical Copilot",
+  "description": "Premium AI Clinical Copilot for healthcare professionals. Powered by Oracle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
